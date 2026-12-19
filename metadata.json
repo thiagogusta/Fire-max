@@ -1,0 +1,8 @@
+{
+  "name": "Fire MAX",
+  "description": "Jogo de fps realista",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
